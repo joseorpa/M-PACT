@@ -283,10 +283,6 @@ Contributions are welcome! Please feel free to submit issues or pull requests.
 
 See the [LICENSE](LICENSE) file for details.
 
-## Author
-
-This tool was created to simplify OpenShift cluster analysis and troubleshooting by providing quick insights into must-gather archives.
-
 ---
 
 **Note**: This tool is designed specifically for OpenShift must-gather archives. For best results, use must-gather archives generated with:
